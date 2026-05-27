@@ -1,0 +1,151 @@
+/* ============================================
+   DESTINOS.CSS — Sección de destinos y cards
+   ============================================ */
+
+.section-destinos {
+    padding: 6rem 4rem;
+    background: var(--arena);
+}
+
+.destinos-header {
+    max-width: 1200px;
+    margin: 0 auto 3.5rem;
+}
+
+/* ---- Grid de cards ---- */
+.cards-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 2rem;
+}
+
+/* ---- Card individual ---- */
+.card {
+    background: #fff;
+    border-radius: var(--radio);
+    overflow: hidden;
+    box-shadow: 0 4px 24px var(--sombra);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 48px rgba(43, 26, 14, 0.2);
+}
+
+/* Imagen */
+.card-img {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.card:hover .card-img img {
+    transform: scale(1.07);
+}
+
+/* Badges sobre la imagen */
+.card-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: var(--oro);
+    color: var(--tierra);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+}
+
+.card-badge.destacado {
+    background: var(--verde);
+    color: #fff;
+    left: auto;
+    right: 1rem;
+}
+
+/* Cuerpo de la card */
+.card-body {
+    padding: 1.6rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.card-body h3 {
+    font-family: var(--fuente-titulo);
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.card-body p {
+    color: var(--gris);
+    font-size: 0.88rem;
+    line-height: 1.7;
+    flex: 1;
+}
+
+/* Pie de la card */
+.card-footer {
+    padding: 0 1.6rem 1.6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.card-meta .precio {
+    font-family: var(--fuente-titulo);
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--oro);
+}
+
+.card-meta .info-dato {
+    font-size: 0.78rem;
+    color: var(--gris);
+}
+
+.btn-card {
+    background: var(--tierra);
+    color: #fff;
+    padding: 0.6rem 1.4rem;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn-card:hover {
+    background: var(--verde);
+    transform: translateY(-1px);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+    .section-destinos { padding: 4rem 1.5rem; }
+    .cards-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+    .cards-grid { grid-template-columns: 1fr; }
+}

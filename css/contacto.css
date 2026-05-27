@@ -1,0 +1,163 @@
+/* ============================================
+   CONTACTO.CSS — Sección de contacto y formulario
+   ============================================ */
+
+.section-contacto {
+    padding: 6rem 4rem;
+    background: var(--arena);
+}
+
+.contacto-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 5rem;
+    align-items: start;
+}
+
+/* ---- Info de contacto ---- */
+.info-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-top: 2rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.info-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+    background: var(--tierra);
+    color: var(--oro-claro);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.info-text strong {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.info-text span {
+    color: var(--gris);
+    font-size: 0.82rem;
+}
+
+/* ---- Tarjeta del formulario ---- */
+.form-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 40px var(--sombra);
+}
+
+.form-card h3 {
+    font-family: var(--fuente-titulo);
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+/* ---- Alertas ---- */
+.alerta {
+    padding: 1rem 1.2rem;
+    border-radius: 12px;
+    margin-bottom: 1.2rem;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+.alerta-ok {
+    background: #e8f5e9;
+    border: 1px solid #81c784;
+    color: #1b5e20;
+}
+
+.alerta-err {
+    background: #ffebee;
+    border: 1px solid #ef9a9a;
+    color: #b71c1c;
+}
+
+/* ---- Grupos del formulario ---- */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+    color: var(--tierra);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1.5px solid #E5DDD0;
+    border-radius: 12px;
+    font-family: var(--fuente-body);
+    font-size: 0.9rem;
+    background: var(--blanco);
+    color: var(--tierra);
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--oro);
+    box-shadow: 0 0 0 3px rgba(201, 150, 42, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* ---- Botón de envío ---- */
+.btn-submit {
+    width: 100%;
+    padding: 0.95rem;
+    background: var(--tierra);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: var(--fuente-body);
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn-submit:hover {
+    background: var(--verde);
+    transform: translateY(-2px);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+    .section-contacto { padding: 4rem 1.5rem; }
+    .contacto-inner   { grid-template-columns: 1fr; gap: 2.5rem; }
+    .form-row         { grid-template-columns: 1fr; }
+}

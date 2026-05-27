@@ -1,0 +1,113 @@
+/* ============================================
+   BASE.CSS — Variables, Reset y Utilidades
+   ============================================ */
+
+/* ---- Variables globales ---- */
+:root {
+    --oro:        #C9962A;
+    --oro-claro:  #E8BE5A;
+    --tierra:     #2B1A0E;
+    --arena:      #F5EDD8;
+    --verde:      #1A3D2B;
+    --blanco:     #FDFAF4;
+    --gris:       #6B6055;
+    --sombra:     rgba(43, 26, 14, 0.18);
+    --radio:      20px;
+    --fuente-titulo: 'Playfair Display', serif;
+    --fuente-body:   'DM Sans', sans-serif;
+}
+
+/* ---- Reset ---- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fuente-body);
+    background: var(--blanco);
+    color: var(--tierra);
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ---- Tipografía base compartida ---- */
+.section-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--oro);
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+    display: block;
+}
+
+.section-title {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 900;
+    line-height: 1.15;
+    color: var(--tierra);
+    margin-bottom: 0.8rem;
+}
+
+.section-title em {
+    color: var(--oro);
+    font-style: italic;
+}
+
+.section-sub {
+    color: var(--gris);
+    line-height: 1.8;
+    font-size: 0.95rem;
+    max-width: 520px;
+}
+
+/* ---- Botones globales ---- */
+.btn-primary {
+    display: inline-block;
+    background: var(--oro);
+    color: var(--tierra);
+    padding: 0.85rem 2.2rem;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.04em;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    box-shadow: 0 4px 20px rgba(201, 150, 42, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(201, 150, 42, 0.5);
+    background: var(--oro-claro);
+}
+
+.btn-secondary {
+    display: inline-block;
+    background: transparent;
+    color: #fff;
+    padding: 0.85rem 2.2rem;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.btn-secondary:hover {
+    border-color: var(--oro);
+    background: rgba(201, 150, 42, 0.1);
+}

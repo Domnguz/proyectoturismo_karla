@@ -1,0 +1,101 @@
+/* ============================================
+   NOSOTROS.CSS — Sección ¿Por qué elegirnos?
+   ============================================ */
+
+.section-nosotros {
+    padding: 6rem 4rem;
+    background: var(--blanco);
+}
+
+.nosotros-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+}
+
+/* ---- Imagen ---- */
+.nosotros-img {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px var(--sombra);
+}
+
+.nosotros-img img {
+    width: 100%;
+    display: block;
+    height: 480px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.nosotros-img:hover img {
+    transform: scale(1.04);
+}
+
+.nosotros-img::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 140px;
+    height: 140px;
+    background: var(--oro);
+    border-radius: 20px;
+    z-index: -1;
+}
+
+/* ---- Texto ---- */
+.nosotros-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* ---- Features ---- */
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+    margin-top: 2rem;
+}
+
+.feature {
+    display: flex;
+    gap: 1.2rem;
+    align-items: flex-start;
+}
+
+.feature-icon {
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    background: var(--arena);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+.feature-text h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.feature-text p {
+    color: var(--gris);
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+    .section-nosotros { padding: 4rem 1.5rem; }
+    .nosotros-inner   { grid-template-columns: 1fr; gap: 2.5rem; }
+    .nosotros-img     { display: none; }
+}

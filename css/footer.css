@@ -1,0 +1,82 @@
+/* ============================================
+   FOOTER.CSS — Pie de página
+   ============================================ */
+
+footer {
+    background: var(--tierra);
+    padding: 3.5rem 4rem 2rem;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 4rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ---- Marca ---- */
+.footer-brand .nav-logo {
+    display: inline-block;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.footer-brand p {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
+    line-height: 1.8;
+    max-width: 300px;
+}
+
+/* ---- Columnas de enlaces ---- */
+.footer-col h4 {
+    color: var(--oro-claro);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+}
+
+.footer-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.footer-col ul a {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.88rem;
+    transition: color 0.2s, padding-left 0.2s;
+}
+
+.footer-col ul a:hover {
+    color: var(--oro-claro);
+    padding-left: 4px;
+}
+
+/* ---- Pie del footer ---- */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 1.8rem auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 0.78rem;
+}
+
+.footer-bottom strong {
+    color: var(--oro);
+    font-weight: 500;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+    footer             { padding: 3rem 1.5rem 1.5rem; }
+    .footer-inner      { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-bottom     { flex-direction: column; gap: 0.5rem; text-align: center; }
+}

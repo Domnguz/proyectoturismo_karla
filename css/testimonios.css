@@ -1,0 +1,94 @@
+/* ============================================
+   TESTIMONIOS.CSS — Sección de opiniones
+   ============================================ */
+
+.section-testimonios {
+    padding: 6rem 4rem;
+    background: var(--verde);
+}
+
+.testimonios-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Sobreescribir colores de sección para fondo oscuro */
+.section-testimonios .section-label { color: var(--oro-claro); }
+.section-testimonios .section-title  { color: #fff; }
+
+/* ---- Grid de testimonios ---- */
+.testimonios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+/* ---- Card de testimonio ---- */
+.testi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radio);
+    padding: 2rem;
+    backdrop-filter: blur(8px);
+    transition: background 0.2s, transform 0.2s;
+}
+
+.testi-card:hover {
+    background: rgba(255, 255, 255, 0.11);
+    transform: translateY(-4px);
+}
+
+.testi-stars {
+    color: var(--oro-claro);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    letter-spacing: 0.1em;
+}
+
+.testi-card > p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 0.9rem;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+/* ---- Autor ---- */
+.testi-author {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-top: 1.5rem;
+}
+
+.testi-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--oro);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--tierra);
+    font-weight: 700;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+.testi-name {
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.testi-lugar {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.78rem;
+    margin-top: 0.1rem;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+    .section-testimonios { padding: 4rem 1.5rem; }
+    .testimonios-grid    { grid-template-columns: 1fr; }
+}
